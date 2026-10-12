@@ -1,1 +1,0 @@
-[Click here to be automagically transported to the YouTube page](https://youtu.be/LbHt4g8Llek)
